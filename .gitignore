@@ -1,0 +1,14 @@
+# Secrets - never commit these
+.env
+
+# Dependencies - reinstalled via npm install, don't commit
+node_modules/
+
+# Runtime data - contains real user chat IDs, shouldn't be public
+data/users.json
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*

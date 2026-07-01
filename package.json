@@ -1,0 +1,17 @@
+{
+  "name": "redstore-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot to look up RedStore.am products by SKU code",
+  "main": "bot.js",
+  "type": "commonjs",
+  "scripts": {
+    "fetch": "node fetchAllNotebooks.js",
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "telegraf": "^4.16.3",
+    "node-fetch": "^2.7.0",
+    "node-cron": "^3.0.3",
+    "dotenv": "^16.4.5"
+  }
+}
